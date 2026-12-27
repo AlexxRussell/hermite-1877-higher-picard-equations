@@ -1,6 +1,6 @@
 # Accessory-Constant Varieties, Fixed-Row Degrees, and Spectral Curves of Higher Elliptic Picard Equations
 
-**Alexander J. D. Russell** · [ORCID 0009-0005-1759-4460](https://orcid.org/0009-0005-1759-4460) · Version 1.0.0
+**Alexander J. D. Russell** · [ORCID 0009-0005-1759-4460](https://orcid.org/0009-0005-1759-4460) · Version 1.0.0 · Zenodo DOI: [10.5281/zenodo.25690228](https://doi.org/10.5281/zenodo.25690228)
 
 [Read the paper (PDF)](paper/picard12.pdf) · [LaTeX source](paper/picard12.tex) · [Symbolic verification scripts](code/) · [Citation metadata](ZENODO_METADATA.json)
 
