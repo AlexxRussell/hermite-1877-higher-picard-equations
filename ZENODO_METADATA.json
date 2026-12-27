@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "title": "Accessory-constant varieties, fixed-row degrees, and spectral curves of higher elliptic Picard equations",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-27",
+    "creators": [
+      {
+        "name": "Russell, Alexander J. D.",
+        "orcid": "0009-0005-1759-4460"
+      }
+    ],
+    "description": "Addressing Charles Hermite's 1877 to 1882 accessory-constant problem for higher-order elliptic Picard differential equations (Sur quelques applications des fonctions elliptiques, sections XXXVII and XXXVIII; Question 12 of Forgotten Open Questions II), we establish the general structural theory of the accessory-constant varieties alongside sharp explicit classifications and obstructions. First, we give a closed-form theta-function parametrization of all elliptic Picard operators of order n >= 3 with arbitrary pole divisor and arbitrary (including non-semisimple) period monodromy, allowing at most n sum m_p apparent singularities, and prove that Hermite's first family with n fixed distinct nonzero apparent zeros is isomorphic to A^n via an explicit determinantal polynomial map of ordinary projective degree n!. Second, for arbitrary nonempty distinct marks and fixed integral indicial rows s_p with sum w(s_p) = 0, we prove that the apparent-singularity-free Picard locus V(s) is Zariski closed, nonempty, pure d-dimensional, and finite and dominant over A_b^d with covering degree equal to ordinary projective degree on every component, and total degree equal to the strictly positive balanced interlacing array count B_* (the Kostka number K_{lambda,(m^n)} in the normalized one-pole case), with V(s) isomorphic to A_b^d whenever B_* = 1. Third, we prove that the unrestricted normalized one-pole union U_n is closed and locally finite analytically, nonconstructible in the Zariski topology, and Zariski dense in A^{D_n}. Fourth, we develop the stationary Gel'fand-Dickey / KP spectral-curve theory on every irreducible component, showing generic joint rank 1 is equivalent to b_n-translation invariance and yields a canonical tangential elliptic cover X -> E of explicit degree with trace-radical normalization and genus formula. Finally, we give complete explicit classifications for n = 3 (k <= 4, including an A_5/S_5 Galois obstruction to radical formulas), the m = 1 upper-bound graphs and complete hook family of degree n - 1, the unconditional 2 + 5 = 7 split at n = 4 row (-2,0,3,5), the unconditional 16 + 8 = 24 split at n = 5 row (-2,0,2,4,6) with explicit commuting order-4 operator, an explicit order-5 rank-1 genus-2 spectral curve, and a two-pole illustration of mark-dependent component splitting.",
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "keywords": [
+      "elliptic Picard equations",
+      "Hermite accessory-constant problem",
+      "Floquet-Bloch solutions",
+      "Kostka numbers",
+      "Gel'fand-Dickey hierarchy",
+      "tangential covers",
+      "Galois obstructions"
+    ],
+    "language": "eng",
+    "version": "1.0.0",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/AlexxRussell/hermite-1877-higher-picard-equations/releases/tag/v1.0.0",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ],
+    "notes": "Archived snapshot of release v1.0.0 from https://github.com/AlexxRussell/hermite-1877-higher-picard-equations."
+  }
+}
